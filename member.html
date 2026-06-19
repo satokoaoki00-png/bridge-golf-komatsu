@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>会員ページ | BRIDGE GOLF KOMATSU</title>
+    <meta name="description" content="BRIDGE GOLF KOMATSUの公開安全なデモ会員ページ。予約、練習目標、共通のお知らせを確認できます。">
+    <link rel="stylesheet" href="member.css?v=no-ticket-barcode">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="app-sidebar">
+        <a class="app-brand" href="index.html" aria-label="トップページへ戻る">
+          <span>B</span>
+          <strong>BRIDGE GOLF<small>KOMATSU</small></strong>
+        </a>
+        <nav class="side-nav" aria-label="会員メニュー">
+          <a class="is-active" href="#dashboard" data-tab="dashboard">マイページ</a>
+          <a href="#schedule" data-tab="schedule">予約・スケジュール</a>
+          <a href="#record" data-tab="record">練習記録・目標</a>
+          <a href="#notice" data-tab="notice">お知らせ</a>
+          <a href="#faq" data-tab="faq">よくある質問</a>
+        </nav>
+        <div class="sidebar-cta">
+          <p>次回予約・変更はLINEで受付中</p>
+          <a href="https://line.me/R/ti/p/@example" target="_blank" rel="noreferrer">LINEで予約する</a>
+          <a class="phone" href="tel:0761581535">電話で予約する</a>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <header class="app-header">
+          <div>
+            <p class="label">Member App</p>
+            <h1>会員マイページ</h1>
+          </div>
+          <div class="header-actions">
+            <span class="notice-dot">お知らせ 2件</span>
+            <a href="index.html">LPへ戻る</a>
+          </div>
+        </header>
+
+        <section class="tab-panel is-active" data-panel="dashboard">
+          <div class="dashboard-grid">
+            <article class="panel next-booking reveal-card">
+              <div class="panel-head">
+                <h2>次回の予約</h2>
+                <a href="https://line.me/R/ti/p/@example" target="_blank" rel="noreferrer">変更する</a>
+              </div>
+              <div class="booking-body">
+                <img src="assets/reason-simulator.png" alt="インドアゴルフブース">
+                <div>
+                  <time>6月18日（水）19:00 - 19:50</time>
+                  <p><span>50分レッスン</span><span>マンツーマン</span></p>
+                  <small>担当コーチ：店舗スタッフ</small>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel score-panel reveal-card">
+              <div class="panel-head">
+                <h2>今月の練習スコア</h2>
+                <small>集計期間：6/1 - 6/14</small>
+              </div>
+              <div class="score-layout">
+                <div><strong>82</strong><span>点 / 100</span></div>
+                <div><strong>+18%</strong><span>前月比</span></div>
+              </div>
+              <div class="meter-list">
+                <label>飛距離 <span>85</span></label>
+                <progress value="85" max="100"></progress>
+                <label>方向性 <span>78</span></label>
+                <progress value="78" max="100"></progress>
+                <label>アプローチ <span>80</span></label>
+                <progress value="80" max="100"></progress>
+              </div>
+            </article>
+
+            <article class="panel goal-panel reveal-card">
+              <h2>今月の目標</h2>
+              <p>アイアンの精度UP</p>
+              <p>グリーンオン率 50%以上</p>
+              <div class="goal-progress"><span style="width: 64%"></span></div>
+              <strong>達成度 64%</strong>
+              <button type="button" data-complete-goal>今日の練習を記録</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="tab-panel" data-panel="schedule">
+          <div class="section-header">
+            <h2>予約・スケジュール</h2>
+            <a href="https://line.me/R/ti/p/@example" target="_blank" rel="noreferrer">LINEで予約相談</a>
+          </div>
+          <div class="schedule-list">
+            <article class="schedule-item reveal-card"><time>6/18（水）19:00</time><strong>50分レッスン</strong><span>予約済み</span></article>
+            <article class="schedule-item reveal-card"><time>6/25（水）19:00</time><strong>50分レッスン</strong><span>仮予定</span></article>
+            <article class="schedule-item reveal-card"><time>7/2（水）19:00</time><strong>練習ブース利用</strong><span>相談可</span></article>
+          </div>
+        </section>
+
+        <section class="tab-panel" data-panel="record">
+          <div class="section-header">
+            <h2>練習記録・目標</h2>
+            <button type="button" data-add-record>記録を追加</button>
+          </div>
+          <div class="record-grid">
+            <article class="panel reveal-card">
+              <h3>レッスン履歴</h3>
+              <ul class="history-list">
+                <li><span>6/11（水）19:00</span><strong>スイング安定</strong><em>5.0</em></li>
+                <li><span>6/4（水）19:00</span><strong>アプローチ練習</strong><em>4.5</em></li>
+                <li><span>5/28（水）19:00</span><strong>方向性チェック</strong><em>5.0</em></li>
+              </ul>
+            </article>
+            <article class="panel reveal-card">
+              <h3>コーチからのメッセージ</h3>
+              <div class="coach-message">
+                <img src="assets/coach.png" alt="コーチ">
+                <p>スイングが安定してきました。引き続き、フィニッシュまで振り切ることを意識して練習しましょう。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="tab-panel" data-panel="notice">
+          <div class="section-header">
+            <h2>お知らせ</h2>
+          </div>
+          <div class="notice-list">
+            <article class="notice-item reveal-card"><time>2026/06/12</time><strong>6月度 初心者向けラウンドレッスン開催のお知らせ</strong><span>イベント</span></article>
+            <article class="notice-item reveal-card"><time>2026/06/01</time><strong>6月の休館日について</strong><span>お知らせ</span></article>
+            <article class="notice-item reveal-card"><time>2026/05/20</time><strong>紹介キャンペーン実施中</strong><span>キャンペーン</span></article>
+          </div>
+        </section>
+
+        <section class="tab-panel" data-panel="faq">
+          <div class="section-header">
+            <h2>よくある質問</h2>
+          </div>
+          <div class="member-faq">
+            <details open><summary>予約変更はどこからできますか？</summary><p>LINEまたはお電話でご相談ください。このデモページ上では送信処理は行いません。</p></details>
+            <details><summary>個人情報は保存されますか？</summary><p>この静的デモでは個人情報や支払い状況を保存・公開しません。</p></details>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <nav class="mobile-tabs" aria-label="モバイル会員メニュー">
+      <a class="is-active" href="#dashboard" data-tab="dashboard">ホーム</a>
+      <a href="#schedule" data-tab="schedule">予約</a>
+      <a href="#record" data-tab="record">記録</a>
+      <a href="#notice" data-tab="notice">お知らせ</a>
+      <a href="#faq" data-tab="faq">メニュー</a>
+    </nav>
+
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+    <script src="member.js?v=tab-fix"></script>
+  </body>
+</html>
